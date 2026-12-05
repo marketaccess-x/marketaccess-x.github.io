@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The AI Stack and Its Trade Barriers: Who Captures the Value? | Market Access X</title>
+    <meta name="description" content="Each layer of the AI stack, from critical materials and energy through chips and data centers to models and applications, is now subject to its own trade and investment restrictions. A layer-by-layer explainer on who captures the value.">
+    <meta property="og:title" content="The AI Stack and Its Trade Barriers: Who Captures the Value?">
+    <meta property="og:description" content="Each layer of the AI stack, from critical materials and energy through chips and data centers to models and applications, is now subject to its own trade and investment restrictions. A layer-by-layer explainer on who captures the value.">
+    <meta property="og:image" content="https://marketaccess-x.com/assets/ai-stack-explainer/fig-01.webp">
+    <meta property="og:url" content="https://marketaccess-x.com/explainers/ai-stack-trade-barriers.html">
+
+    <!-- MailerLite Universal -->
+    <script>
+        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+        ml('account', '2189776');
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg:          #f2f4f8;
+            --bg-dark:     #1c2333;
+            --text:        #2c3444;
+            --text-mid:    #4a5568;
+            --text-light:  #7a8599;
+            --accent:      #2a6e9e;
+            --accent-pale: #d4e6f3;
+            --accent-dark: #1a4f75;
+            --border:      rgba(44, 52, 68, 0.1);
+            --border-mid:  rgba(44, 52, 68, 0.18);
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'DM Sans', system-ui, sans-serif;
+            --font-mono:    'DM Mono', monospace;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+        body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; height: auto; }
+
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 48px; height: 64px;
+            background: rgba(242, 244, 248, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-logo { display: flex; align-items: center; gap: 2px; }
+        .nav-logo-mark { width: 52px; height: 52px; border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .nav-logo-mark img { width: 52px; height: 52px; object-fit: contain; }
+        .nav-logo-text { display: flex; flex-direction: column; line-height: 1.6; }
+        .nav-logo-text strong { font-family: var(--font-display); font-size: 16px; font-weight: 600; color: var(--text); }
+        .nav-logo-text span { font-size: 10px; color: var(--text-light); letter-spacing: 0.08em; text-transform: uppercase; }
+        .nav-back { font-size: 13px; font-weight: 500; color: var(--text-mid); display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
+        .nav-back:hover { color: var(--accent); }
+
+        /* header band */
+        .ex-head { margin-top: 64px; background: var(--bg-dark); color: #fff; padding: 72px 48px 56px; }
+        .ex-head-inner { max-width: 860px; margin: 0 auto; }
+        .ex-eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+        .ex-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: #7ab8db; }
+        .ex-head h1 { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.12; margin-bottom: 10px; }
+        .ex-sub { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; color: #7ab8db; margin-bottom: 22px; }
+        .ex-dek { font-size: 16.5px; line-height: 1.7; color: rgba(255,255,255,0.72); max-width: 700px; margin-bottom: 26px; font-weight: 300; }
+        .ex-byline { font-size: 13px; color: rgba(255,255,255,0.55); margin-bottom: 26px; }
+        .ex-byline strong { color: #fff; font-weight: 500; }
+        .ex-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; padding: 12px 22px; border-radius: 4px; transition: background 0.18s, color 0.18s; }
+        .btn-solid { background: var(--accent); color: #fff; }
+        .btn-solid:hover { background: var(--accent-dark); }
+        .btn-ghost { color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.35); }
+        .btn-ghost:hover { background: rgba(255,255,255,0.08); }
+        .btn-outline { color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+        .btn-outline:hover { background: var(--accent); color: #fff; }
+
+        .stats { max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; transform: translateY(-28px); }
+        .stat { background: #fff; padding: 20px 20px 22px; }
+        .stat-n { font-family: var(--font-display); font-size: 1.7rem; color: var(--accent-dark); line-height: 1; margin-bottom: 8px; }
+        .stat-l { font-size: 12px; line-height: 1.5; color: var(--text-mid); }
+
+        .ex-wrap { max-width: 760px; margin: 0 auto; padding: 8px 24px 80px; }
+        .takeaways { background: var(--bg-dark); color: rgba(255,255,255,0.8); border-radius: 8px; padding: 30px 32px 10px; margin-bottom: 18px; }
+        .takeaways-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #7ab8db; margin-bottom: 16px; }
+        .takeaways p { font-size: 15px; line-height: 1.7; margin-bottom: 18px; }
+        .takeaways strong { color: #fff; font-weight: 600; }
+        .asof { font-size: 12.5px; font-style: italic; color: var(--text-light); margin-bottom: 40px; }
+
+        .toc { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 22px 26px; margin-bottom: 56px; }
+        .toc-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+        .toc ol { columns: 2; column-gap: 32px; padding-left: 20px; }
+        .toc li { font-size: 14px; line-height: 1.5; color: var(--text-mid); margin-bottom: 7px; break-inside: avoid; }
+        .toc a:hover { color: var(--accent); }
+
+        .ex-body h2 { font-family: var(--font-display); font-size: 1.75rem; font-weight: 500; line-height: 1.25; color: var(--text); margin: 56px 0 18px; padding-top: 22px; border-top: 1px solid var(--border); }
+        .ex-body h2:first-child { margin-top: 0; }
+        .ex-body p { font-size: 16.5px; line-height: 1.8; color: var(--text-mid); margin-bottom: 20px; }
+        .ex-body p strong { color: var(--text); font-weight: 600; }
+        .ex-body a { color: var(--accent); border-bottom: 1px solid rgba(42,110,158,0.3); transition: border-color 0.2s; }
+        .ex-body a:hover { border-color: var(--accent); }
+        .ex-body ul, .ex-body ol { padding-left: 22px; margin-bottom: 22px; }
+        .ex-body li { font-size: 15px; line-height: 1.65; color: var(--text-mid); margin-bottom: 8px; }
+        .ex-body mark { background: none; color: inherit; }
+
+        figure { margin: 28px -60px 32px; }
+        figcaption { font-size: 12.5px; font-style: italic; color: var(--text-light); text-align: center; margin-top: 12px; }
+
+        .table-caption { font-size: 12.5px; font-style: italic; color: var(--text-light); margin: 28px 0 8px; }
+        .table-wrap { overflow-x: auto; margin: 0 0 14px; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+        .table-wrap table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.5; color: var(--text-mid); }
+        .table-wrap thead tr, .table-wrap thead th { background: var(--bg-dark); color: #fff; text-align: left; font-weight: 600; }
+        .table-wrap th, .table-wrap td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; text-align: left; }
+        .table-wrap tbody tr:last-child td { border-bottom: none; }
+        .table-wrap td strong { color: var(--text); }
+        .table-wrap td p { font-size: 13.5px; line-height: 1.5; margin: 0 0 6px; }
+        .source-note { font-size: 12.5px !important; line-height: 1.6 !important; color: var(--text-light) !important; margin-bottom: 28px !important; }
+
+        .callout { background: #fff; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 6px; padding: 22px 26px 8px; margin: 24px 0 30px; }
+        .callout p { margin-bottom: 10px; }
+        .callout p:first-child strong { font-family: var(--font-display); font-size: 1.1rem; font-weight: 500; }
+
+        .small-head { font-family: var(--font-display); font-size: 1.1rem; font-weight: 500; color: var(--text); margin: 40px 0 10px; }
+        .disclaimer { font-size: 13px !important; line-height: 1.65 !important; color: var(--text-light) !important; }
+
+        .end-cta { margin-top: 48px; padding: 26px 28px; background: #fff; border: 1px solid var(--border); border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+        .end-cta p { font-size: 14.5px; color: var(--text-mid); margin: 0; }
+
+        .newsletter-strip { background: var(--accent); padding: 60px 48px; display: flex; justify-content: center; align-items: center; }
+        .newsletter-strip .ml-embedded { width: 100%; max-width: 560px; }
+        .newsletter-strip .ml-embedded .ml-form-embedWrapper { background: transparent !important; box-shadow: none !important; padding: 0 !important; }
+        .newsletter-strip .ml-embedded h4 { font-family: 'Playfair Display', Georgia, serif !important; color: white !important; }
+        .newsletter-strip .ml-embedded p, .newsletter-strip .ml-embedded label { color: rgba(255,255,255,0.75) !important; }
+        .newsletter-strip .ml-embedded .ml-form-fieldRow input { background: rgba(255,255,255,0.12) !important; border: 1px solid rgba(255,255,255,0.2) !important; color: white !important; border-radius: 4px !important; }
+        .newsletter-strip .ml-embedded .ml-form-embedSubmit button { background: var(--bg-dark) !important; color: white !important; font-family: 'DM Sans', system-ui, sans-serif !important; border-radius: 4px !important; }
+
+        footer { background: var(--bg-dark); padding: 36px 48px; display: flex; align-items: center; justify-content: space-between; color: rgba(255,255,255,0.35); font-size: 12px; }
+        footer a { color: rgba(255,255,255,0.35); margin-left: 20px; transition: color 0.2s; }
+        footer a:hover { color: rgba(255,255,255,0.7); }
+
+        @media (max-width: 960px) {
+            figure { margin-left: 0; margin-right: 0; }
+        }
+        @media (max-width: 768px) {
+            nav { padding: 0 20px; }
+            .nav-back { font-size: 12px; }
+            .ex-head { padding: 48px 20px 52px; }
+            .stats { grid-template-columns: repeat(2, 1fr); margin: 0 20px; }
+            .ex-wrap { padding: 8px 20px 60px; }
+            .toc ol { columns: 1; }
+            figure { margin-left: -8px; margin-right: -8px; }
+            .newsletter-strip { padding: 40px 20px; }
+            footer { flex-direction: column; gap: 12px; padding: 24px 20px; text-align: center; }
+        }
+        @media print {
+            nav, .ex-actions, .newsletter-strip, .end-cta, footer { display: none; }
+        }
+    </style>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-ZVYSyBFUXb2PULyebMZu1.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+</head>
+<body>
+
+    <nav>
+        <a href="../index.html" class="nav-logo">
+            <div class="nav-logo-mark">
+                <img src="../assets/Symbol.png" alt="Market Access X logo">
+            </div>
+            <div class="nav-logo-text">
+                <strong>Market Access X</strong>
+                <span>Where policy risk meets operational reality</span>
+            </div>
+        </a>
+        <a href="../index.html#market-insights" class="nav-back">&larr; Back to Market Insights</a>
+    </nav>
+
+    <header class="ex-head">
+        <div class="ex-head-inner">
+            <div class="ex-eyebrow">Explainer &middot; December 2026 Edition</div>
+            <h1>The AI Stack and Its Trade Barriers</h1>
+            <div class="ex-sub">Who Captures the Value?</div>
+            <p class="ex-dek">Each layer of the AI stack, from critical materials and energy through chips and data centers to models and applications, is now subject to its own trade and investment restrictions. This explainer maps those barriers and the countries positioning themselves around them, and points to who stands to capture the value that these restrictions inevitably redistribute.</p>
+            <div class="ex-byline"><strong>Simon Lacey</strong> &middot; Market Access X &middot; December 2026</div>
+            <div class="ex-actions">
+                <a href="../assets/ai-stack-trade-barriers-explainer.pdf" class="btn btn-solid" target="_blank" rel="noopener">Download the PDF</a>
+                <a href="../articles/ai-stack-trade-barriers.html" class="btn btn-ghost">Read the summary article</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="stats">
+<div class="stat"><div class="stat-n">$425bn</div><div class="stat-l">China&#x27;s 2025 imports of integrated circuits, against $295bn of crude
+oil</div></div>
+<div class="stat"><div class="stat-n">72.5%</div><div class="stat-l">TSMC&#x27;s share of global foundry revenue in Q2 2026, per
+TrendForce</div></div>
+<div class="stat"><div class="stat-n">15%</div><div class="stat-l">Estimated US shortage of power transformers in 2026, per Wood
+Mackenzie</div></div>
+<div class="stat"><div class="stat-n">12M TPP</div><div class="stat-l">Compute served to Chinese firms that now triggers a US license for
+overseas data centers</div></div>
+    </div>
+
+    <main class="ex-wrap">
+        <div class="takeaways">
+            <div class="takeaways-label">Key takeaways</div>
+<p><strong>AI is a contest over physical inputs.</strong> Behind
+every model sit power stations, minerals, chips, data centers and
+cables, and international trade in each of these inputs is now regulated
+by someone for strategic reasons.</p>
+<p><strong>Each layer of the stack has its own economic
+geography.</strong> Critical materials and energy equipment lean toward
+China, chips and chipmaking tools toward the United States and its
+allies, and data centers toward whoever has cheap power and permission
+to buy chips and to lease out the compute they produce. A country's
+position in AI is the sum of its positions across the whole stack.</p>
+<p><strong>The two trade policy toolkits are converging.</strong>
+Tariffs have become the least interesting instrument, as export
+controls, investment screening, procurement bans and data rules now do
+the work, and almost every American instrument has acquired a Chinese
+counterpart, including the long-arm jurisdiction that each side once
+criticized in the other.</p>
+<p><strong>National security carries almost all of it.</strong> The
+security exceptions do the legal work, which is one reason the WTO has
+so little to say about the trade rules that now govern the AI stack.</p>
+<p><strong>Hosting the physical layers captures less value than
+governments expect.</strong> The returns on the build-out will be
+decided at the top of the stack, by whoever builds AI into services and
+manufacturing, and that depends on digital capital and openness rather
+than on data centers alone.</p>
+        </div>
+        <p class="asof"><em>Developments are stated as of December 4, 2026. This explainer is
+not investment, legal, or compliance advice.</em></p>
+
+        <div class="toc" role="navigation" aria-label="Contents">
+            <div class="toc-label">Contents</div>
+            <ol>
+<li><a href="#the-ai-stack-as-a-trade-story">The AI Stack as a Trade
+Story</a></li>
+<li><a href="#the-six-layer-stack">The Six-Layer Stack</a></li>
+<li><a href="#the-trade-policy-toolkit-and-its-legal-basis">The Trade Policy
+Toolkit and Its Legal Basis</a></li>
+<li><a href="#three-deep-dives">Three Deep Dives</a></li>
+<li><a href="#deep-dive-1-chips-and-chipmaking-equipment">Deep Dive 1: Chips
+and Chipmaking Equipment</a></li>
+<li><a href="#deep-dive-2-energy-and-grid-equipment">Deep Dive 2: Energy and
+Grid Equipment</a></li>
+<li><a href="#deep-dive-3-data-centers-and-connectivity">Deep Dive 3: Data
+Centers and Connectivity</a></li>
+<li><a href="#the-other-layers">The Other Layers</a></li>
+<li><a href="#who-is-positioning-where">Who Is Positioning Where</a></li>
+<li><a href="#the-contest-at-the-top-of-the-stack">The Contest at the Top of
+the Stack</a></li>
+<li><a href="#who-benefits">Who Benefits</a></li>
+<li><a href="#what-to-watch-december-2026">What to Watch: December 2026</a></li>
+<li><a href="#about-this-explainer">About This Explainer</a></li>
+<li><a href="#sources">Sources</a></li>
+            </ol>
+        </div>
+
+        <div class="ex-body">
+<h2 id="the-ai-stack-as-a-trade-story">The AI Stack as a Trade
+Story</h2>
+<p>The rivalry over artificial intelligence is usually told as a race
+between laboratories, but it is just as much a contest over physical
+things. When a senator suggested at his confirmation hearing in January
+2025 that the United States was in a clean energy arms race with China,
+Scott Bessent replied that China would build a hundred new coal plants
+that year and that "there is not a clean energy race. There is an energy
+race" (<a href="https://www.dailywire.com/news/treasury-nominee-scott-bessent-schools-dem-senator-on-energy-race-with-china" target="_blank" rel="noopener">Daily
+Wire</a>). In the meeting where OpenAI's executives first explained to
+President Trump what the technology could do, as recounted by Maggie
+Haberman and Jonathan Swan in <em>Regime Change</em>, the phrase that
+stuck was that compute is the new oil.</p>
+<p>For China, that analogy is already a fair description of the import
+bill. In 2025 China imported US$425 billion of integrated circuits
+against US$295 billion of crude oil, which makes chips its largest
+single import by a wide margin (<a href="https://www.worldstopexports.com/chinas-top-10-imports/?expand_article=1" target="_blank" rel="noopener">World's
+Top Exports, from customs data</a>), and Chinese customs counted 591.7
+billion individual chips coming into the country (<a href="https://axis-intelligence.com/china-semiconductor-statistics/" target="_blank" rel="noopener">Axis
+Intelligence, citing customs data</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-02.webp" alt="China&#x27;s imports of integrated circuits and crude oil in 2025, US$ billion" width="1600" height="1091" loading="lazy"><figcaption>Figure 1. China&#x27;s imports of integrated circuits and crude oil in
+2025, US$ billion</figcaption></figure>
+<p>The headline comparison needs one qualification, which in fact
+strengthens the point. Oil is consumed at home, whereas a good part of
+China's chip bill passes straight through Chinese factories into
+exported phones, computers and servers, and some imported chips are
+merely packaged or tested in China before being exported again. China
+also exported US$201.9 billion of chips in 2025 (<a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/14/as-chinas-us-exports-plunge-in-2025-beijing-banks-on-diversification-for-2026-growth" target="_blank" rel="noopener">The
+Star, citing Chinese customs</a>), so its net chip imports came to
+roughly US$223 billion. What makes the dependence strategic is less its
+size than its concentration. In 2024, Taiwan, South Korea and Malaysia
+together supplied about 75% of China's chip imports by value, and
+processors and controllers made up half of the total (<a href="https://www.indexbox.io/blog/electronic-chip-china-market-overview-2024-2/" target="_blank" rel="noopener">IndexBox</a>).
+Oil, by contrast, comes to China from dozens of suppliers, none of which
+provides more than about a fifth. By value, the imports lean heavily
+toward the advanced processors made by TSMC and the memory chips made in
+Korea and Japan, which are exactly the products that are hardest to
+replace.</p>
+<p>If compute is the new oil, it also has a supply chain that further
+strengthens the analogy. It needs an energy source, which is power and
+the grid equipment that delivers it; raw materials such as gallium,
+germanium and rare earths; refineries, which in this world are chip fabs
+and data centers; pipelines, which are the fiber and submarine cables
+that carry data; and customers, which are the models and applications
+that people and firms actually use. International trade across every one
+of these links is now regulated by somebody, for strategic reasons, and
+that is the subject of this explainer.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-03.webp" alt="The oil-style supply chain of compute: every link is now regulated by someone" width="1600" height="629" loading="lazy"><figcaption>Figure 2. The oil-style supply chain of compute: every link is
+now regulated by someone</figcaption></figure>
+<h2 id="the-six-layer-stack">The Six-Layer Stack</h2>
+<p>The framework used here starts from Jensen Huang's idea of a
+"five-layer cake" of energy, chips, infrastructure, models and
+applications, and adapts it in two ways for an analysis of trade and
+investment policy. Critical materials become a layer of their own,
+because that is where China holds its strongest levers. Data and digital
+capital sit at the top together with applications, because that is where
+most of the value will actually be captured from AI.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-01.webp" alt="The six layers of the AI stack and who leads each, with people, know-how and IP running across all of them" width="1344" height="776" loading="lazy"><figcaption>Figure 3. The six layers of the AI stack and who leads each, with
+people, know-how and IP running across all of them</figcaption></figure>
+<p>People, know-how and intellectual property do not form a distinct
+layer of their own, because they run through every one of them, from the
+engineers who refine minerals and design chips to the researchers who
+train models and the programmers who build applications. Knowledge can
+walk out of the door, which is why both governments now regulate the
+movement of people alongside goods.</p>
+<p>Each layer has a different economic geography. The bottom two lean
+toward China, chips and chipmaking tools toward the United States and
+its allies, and data centers toward whoever combines cheap power with
+permission to buy chips and then lease the compute they generate. A
+country's position in AI is therefore the sum of its positions across
+the whole stack, and not its position in any one layer.</p>
+<p>The layers also differ in how specific they are to AI, and that
+difference matters for any assessment of who is "positioning" for the AI
+boom. Diversifying the processing of critical minerals, for example, is
+a sensible policy in its own right, for the simple reason that the
+dependence on China is so concentrated and the uses of those minerals so
+varied; it would overstate matters to call it an AI strategy. At the
+same time, AI adds a new and fast-growing source of demand to
+dependencies that already existed, and at the top of the stack its
+general-purpose character means that the applications layer is, in
+effect, the whole economy. This explainer therefore distinguishes three
+tiers.</p>
+<div class="table-caption">Table 1. Three tiers of AI specificity across the stack</div>
+<div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Tier</strong></th>
+<th><strong>Layers</strong></th>
+<th><strong>What positioning here means</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI-specific</strong></td>
+<td>AI accelerators and high-bandwidth memory; AI data centers; frontier
+and sovereign models</td>
+<td>A genuine AI strategy</td>
+</tr>
+<tr>
+<td><strong>Shared foundations</strong></td>
+<td>Critical minerals; energy and grid equipment; fiber and cables;
+mature-node chips</td>
+<td>AI competes with electric vehicles, defense and the energy
+transition for the same inputs; suppliers here are foundations on which
+AI depends rather than AI players</td>
+</tr>
+<tr>
+<td><strong>Diffuse</strong></td>
+<td>Applications, data and digital capital; people and know-how</td>
+<td>AI spreads through the whole economy, so value capture depends on
+how quickly and widely adoption takes place, which itself depends on
+digital capacity more generally.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-trade-policy-toolkit-and-its-legal-basis">The Trade Policy
+Toolkit and Its Legal Basis</h2>
+<p>For those of us who grew up on trade policy, tariffs and other
+measures applied at the border used to be the main event, but in this
+field they have become the least interesting instrument. What actually
+shapes the AI stack is a set of export controls, investment screening,
+procurement bans, entity lists and data rules, and both governments now
+use the full set of instruments available to them.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-04.webp" alt="The two toolkits: almost every American instrument now has a Chinese counterpart" width="1600" height="689" loading="lazy"><figcaption>Figure 4. The two toolkits: almost every American instrument now
+has a Chinese counterpart</figcaption></figure>
+<p><strong>The toolkits are converging.</strong> It is often said in
+China that Beijing is simply responding to American measures, and on the
+sequence of events there is a good deal of truth in that, since China's
+Export Control Law, its Unreliable Entity List and its controls on
+critical minerals followed Washington's measures against Huawei and
+against advanced chips. For many years, however, the two sides used
+economic leverage in quite different ways. The United States relied on
+its control of the central nodes of global networks, which Henry Farrell
+and Abraham Newman describe as "weaponized interdependence": the dollar
+clearing system and SWIFT first, and later chip technology, design
+software and the tools that make chips (<a href="https://muse.jhu.edu/article/730804" target="_blank" rel="noopener">International Security</a>).
+Its measures were formal, published and global in scope. China, from at
+least 2010, tended to restrict access to its own market when it felt
+politically offended, through informal measures that offered plausible
+deniability, as with Norwegian salmon after the 2010 Nobel Peace Prize,
+rare earth shipments to Japan in the same year, and later South Korea,
+Australia and Lithuania (<a href="https://www.csis.org/analysis/time-collective-pushback-against-chinas-economic-coercion" target="_blank" rel="noopener">CSIS</a>;
+<a href="https://www.cfr.org/article/protecting-us-allies-and-partners-chinese-economic-coercion" target="_blank" rel="noopener">CFR</a>).</p>
+<p>What has changed is that each side has learned from the other. Since
+2023 China has used chokepoints too, beginning with gallium and
+germanium and culminating in the rare earth controls of October 2025,
+which forced Washington to delay a major expansion of its own export
+controls as part of the Busan truce (<a href="https://www.thewirechina.com/2025/11/16/the-chokepoint-race-us-china-trade/" target="_blank" rel="noopener">The
+Wire China</a>). Beijing still relies on discretion more than published
+rules: because it suspended rather than abolished that regime, rare
+earth volumes can shift again with little warning, and that discretion
+is itself the point (<a href="https://globaltradealert.org/reports/divide-and-rule" target="_blank" rel="noopener">Global Trade
+Alert</a>). Washington, for its part, increasingly uses tariffs and
+access to its own market as instruments of pressure. The toolkits are
+converging, irrespective of who started it.</p>
+<p><strong>Long arm meets long arm.</strong> The convergence goes
+furthest in the most sensitive area of all, which is extraterritorial
+jurisdiction. For many years the United States has claimed, through the
+foreign direct product rule, that goods made abroad with American tools,
+software or technology fall under its export controls. In October 2025
+MOFCOM published Announcement 61, which would require a Chinese license
+for goods made abroad containing even 0.1% of Chinese-origin rare
+earths, or made with Chinese processing know-how. That rule is suspended
+until January 10, 2027, but its logic is exactly the same as the
+American one. As Paul Triolo puts it, each side's long-arm claim becomes
+the other side's best argument for its own measures (<a href="https://pstaidecrypted.substack.com" target="_blank" rel="noopener">AIStackDecrypted</a>,
+November 21, 2026). This is where the real friction now lies, much more
+than in tariffs, and it is an area where international trade rules have
+very little to say.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-05.webp" alt="The foreign direct product rule and MOFCOM Announcement 61 rest on the same logic" width="1600" height="680" loading="lazy"><figcaption>Figure 5. The foreign direct product rule and MOFCOM Announcement
+61 rest on the same logic</figcaption></figure>
+<p><strong>National security does the legal work.</strong> Under WTO
+law, export restrictions are in principle disciplined by Article XI of
+the GATT, but governments invoke the security exceptions in GATT Article
+XXI and GATS Article XIV bis instead. The panel in <em>Russia – Traffic
+in Transit</em> (2019) held that Article XXI is not entirely
+self-judging, and the panel in <em>US – Origin Marking</em> (2022), a
+case brought by Hong Kong, China, rejected the American security
+defense. The United States maintains that the exception is self-judging,
+and since the Appellate Body stopped functioning at the end of 2019,
+none of these rulings can be enforced in practice. The WTO disciplines
+tariffs and subsidies far more tightly than it disciplines the
+instruments that now govern the AI stack.</p>
+<p>In the United States, the Supreme Court held in <em>Learning
+Resources v. Trump</em> in February 2026 that IEEPA does not authorize
+the President to impose tariffs (<a href="https://globaltaxnews.ey.com/news/2026-0486-us-supreme-court-rules-ieepa-does-not-authorize-presidents-to-impose-tariffs" target="_blank" rel="noopener">EY</a>).
+Washington first replaced those tariffs with a temporary 10% surcharge
+under Section 122 of the Trade Act of 1974, a balance-of-payments
+provision limited to 150 days. The Court of International Trade held 2–1
+in May that the surcharge did not meet the statute's requirements,
+although collection continued for everyone but the plaintiffs, and it
+expired on July 24 (<a href="https://www.americanbar.org/groups/public_contract_law/resources/procurement-lawyer/2026-fall/ieepa-tariffs-struck-down-replacement-tariffs-expired/" target="_blank" rel="noopener">ABA</a>;
+<a href="https://www.hklaw.com/en/insights/publications/2026/05/us-court-of-international-trade-invalidates-the-administrations" target="_blank" rel="noopener">Holland
+&amp; Knight</a>). At that very moment, tariffs of 10% or 12.5% took
+effect on imports from 60 trading partners under Section 301, which
+allows the US Trade Representative to act against what it considers
+unfair foreign practices, in this case the failure to ban imports made
+with forced labor (<a href="https://globaltaxnews.ey.com/news/2026-1607" target="_blank" rel="noopener">EY</a>). Sector
+tariffs on chips, steel, autos and even lumber rest on Section 232 of
+the Trade Expansion Act of 1962, which allows the President to restrict
+imports that the Commerce Department finds to threaten national
+security, and goods covered by Section 232 are excluded from the new
+Section 301 duties. The American tariff wall has therefore been rebuilt
+on statutes that require an investigation first, and much of it is now
+justified on grounds of national security.</p>
+<p><strong>Classify every measure.</strong> It helps to classify each
+measure as proposed, imposed or suspended, and to note who imposes it.
+The suspended category matters most at present, because several of
+China's critical-mineral controls are suspended rather than withdrawn,
+which keeps them in reserve as bargaining chips.</p>
+<h2 id="three-deep-dives">Three Deep Dives</h2>
+<p>Three layers are examined here in depth, because they carry the
+clearest numbers and the sharpest measures on both the American and the
+Chinese side. Each is taken through the same frame, so that they can be
+compared.</p>
+<div class="callout"><p><strong>The Seven-Step Frame</strong></p>
+<ol type="1">
+<li><p>What it is and where it sits in the stack</p></li>
+<li><p>Who produces it, and how concentrated that production is</p></li>
+<li><p>How it is traded: as goods, as services or through
+investment</p></li>
+<li><p>Barriers and their legal basis, classified as proposed, imposed
+or suspended</p></li>
+<li><p>The interests behind the barriers</p></li>
+<li><p>Responses, winners and losers</p></li>
+<li><p>What to watch</p></li>
+</ol></div>
+<h2 id="deep-dive-1-chips-and-chipmaking-equipment">Deep Dive 1: Chips
+and Chipmaking Equipment</h2>
+<p>Chips are where the United States holds its strongest lever and has
+pulled it hardest, and they show more clearly than any other layer that
+controls reroute trade and accelerate substitution rather than stopping
+either.</p>
+<p><strong>1. What it is.</strong> The layer covers AI accelerators,
+both GPUs and custom chips; high-bandwidth memory (HBM); the foundries
+that make the chips; and the equipment on which the foundries depend. It
+is the layer that turns electricity into compute.</p>
+<p><strong>2. Who produces it.</strong> Production is extraordinarily
+concentrated. TSMC took a record 72.5% of global foundry revenue in the
+second quarter of 2026 (<a href="https://focustaiwan.tw/business/202609090025" target="_blank" rel="noopener">Focus Taiwan, citing
+TrendForce</a>), and its share of the most advanced nodes is higher
+still. Nvidia earned US$126 billion in 2025, about 16% of a US$793
+billion global chip market (<a href="https://statista.com/chart/36242/largest-semiconductor-vendors-worldwide-and-year-over-year-growth/" target="_blank" rel="noopener">Statista,
+citing Gartner</a>). The tools come from a handful of firms in the
+United States, Japan and the Netherlands, and only one company in the
+world, ASML, can supply EUV lithography. Huawei expects AI-chip revenue
+of about US$12 billion in 2026, up from US$7.5 billion (<a href="https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero" target="_blank" rel="noopener">Tom's
+Hardware</a>).</p>
+<p>China's binding constraint, however, is memory rather than logic. An
+AI accelerator pairs a logic die, which does the computation, with
+stacks of HBM, which feed it data, and almost all of the world's HBM
+comes from SK Hynix, Samsung and Micron. Washington extended its
+controls to advanced HBM in December 2024 (<a href="https://techwireasia.com/2026/09/china-ai-chip-hbm-shortage/" target="_blank" rel="noopener">TechWire
+Asia</a>). Epoch AI estimates that, even after drawing on stockpiles,
+substitutes and smuggled memory, Huawei will produce less than 4% as
+much AI compute as Nvidia in 2026, and that the bottleneck will shift
+from memory to chip performance only as Chinese HBM output grows toward
+2030 (<a href="https://epoch.ai/publications/huaweis-roadmap-to-2031" target="_blank" rel="noopener">Epoch
+AI</a>).</p>
+<p><strong>3. How it is traded.</strong> Chips are traded mainly as
+goods, through the import pattern described above. The AI build-out has
+also redrawn American trade: Taiwan's exports to the United States rose
+78% to US$198.3 billion in 2025 (<a href="https://www.taiwannews.com.tw/en/news/6367338" target="_blank" rel="noopener">Taiwan News</a>),
+and in late 2025 the United States imported more from Taiwan than from
+China for the first time since 1992 (<a href="https://www.taipeitimes.com/News/front/archives/2026/02/21/2003852631" target="_blank" rel="noopener">Taipei
+Times</a>). Hong Kong has become the main entry route into China,
+handling 52% of China's chip purchases in the first five months of 2026
+(<a href="https://thenextweb.com/news/hong-kong-china-ai-chip-trade-hub" target="_blank" rel="noopener">The
+Next Web</a>).</p>
+<p><strong>4. Barriers and their legal basis.</strong></p>
+<div class="table-caption">Table 2. Barriers to trade in chips and chipmaking
+equipment</div>
+<div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Measure</strong></th>
+<th><strong>Imposed by</strong></th>
+<th><strong>Status</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Controls on advanced chips and chipmaking tools to China (since
+October 2022, tightened in 2023 and 2024)</td>
+<td>United States, with subsequent Dutch and Japanese alignment</td>
+<td>Imposed</td>
+</tr>
+<tr>
+<td>H200 and MI325X sales to China under license, with the US government
+taking 25% of the proceeds, collected as a Section 232 tariff when the
+chips pass through the United States for testing</td>
+<td>United States</td>
+<td>Imposed; licenses for about 879,000 chips approved December 2025 to
+May 2026; shipments now halted</td>
+</tr>
+<tr>
+<td>Remote access rule: license needed to supply chips to data centers
+serving more than 12 million TPP of compute to China-headquartered
+firms</td>
+<td>United States</td>
+<td>Imposed (interim final rule, effective November 19, 2026; comments
+due January 19, 2027)</td>
+</tr>
+<tr>
+<td>Foundry rule: logic chips at 16/14nm or below presumed controlled
+unless the designer is on the US approved list</td>
+<td>United States</td>
+<td>Imposed (same rule)</td>
+</tr>
+<tr>
+<td>AI OVERWATCH Act, Chip Security Act and MATCH Act, folded into the
+annual defense bill: an 18-month bar on Blackwell-class chips to China,
+location verification for exported chips, and alignment of allied
+controls on chipmaking tools</td>
+<td>United States (Congress)</td>
+<td>Proposed; cleared for inclusion in the defense bill on December 3,
+2026</td>
+</tr>
+<tr>
+<td>Guidance against buying Nvidia chips; foreign AI chips barred from
+state-funded data centers</td>
+<td>China</td>
+<td>Imposed (reported, not published)</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source-note">Sources: <a href="https://www.pillsburylaw.com/en/news-and-insights/commerce-restricts-remote-access-advanced-chips.html" target="_blank" rel="noopener">Pillsbury</a>;
+<a href="https://www.congress.gov/crs-product/LSB11409" target="_blank" rel="noopener">CRS</a>; <a href="https://www.hngn.com/articles/273916/20261121/house-records-show-us-approved-879000-ai-chips-china.htm" target="_blank" rel="noopener">HNGN</a>;
+<a href="https://www.aol.com/articles/exclusive-china-bans-foreign-ai-090709029.html" target="_blank" rel="noopener">Reuters
+via AOL</a>; <a href="https://www.koreatimes.co.kr/world/20261111/us-lawmakers-push-for-tougher-china-export-controls-in-defense-bill-amid-nvidia-scrutiny" target="_blank" rel="noopener">Korea
+Times</a>.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-06.webp" alt="The November 2026 rule and its two halves" width="1600" height="679" loading="lazy"><figcaption>Figure 6. The November 2026 rule and its two halves</figcaption></figure>
+<p>The less reported half of the November rule may well matter more.
+Foundries and packagers must now presume that any logic chip at 16 or 14
+nanometers or below is a controlled chip unless its designer is on the
+American approved list, which includes Nvidia, AMD, Apple, MediaTek and
+Realtek but no mainland Chinese firm, since companies headquartered in
+China or Macau are not eligible to join it (<a href="https://theedgemalaysia.com/node/826552" target="_blank" rel="noopener">The Edge</a>). TSMC and
+Samsung have already paused shipments for Xiaomi, Oppo, Vivo, Baidu's
+Kunlun unit and ByteDance (<a href="https://aiweekly.co/alerts/tsmc-and-samsung-pause-some-china-chip-shipments-under-new-bis-rule" target="_blank" rel="noopener">AI
+Weekly, citing the Financial Times</a>), and Chinese designers are
+expected to be limited to 28 and 40 nanometers for the time being (<a href="https://www.thestandard.com.hk/innovation/article/349047/TSMC-tightens-China-AI-chip-curbs-as-new-US-rules-close-manufacturing-loophole-sources-say" target="_blank" rel="noopener">The
+Standard</a>).</p>
+<p>To put that in perspective, 28 and 40 nanometers is technology that
+was at the leading edge more than a decade ago. It is perfectly adequate
+for cars, home appliances and industrial equipment, but nowhere near
+good enough for a flagship smartphone or an AI accelerator, which today
+are made at five or three nanometers. The only alternative at home is
+SMIC, which can make chips at around seven nanometers without the most
+advanced lithography machines, but at higher cost and lower yields, and
+with capacity that is already stretched and largely taken up by Huawei.
+The effect of the rule is therefore to push China's leading chip
+designers out of the world's best foundries and into a domestic
+queue.</p>
+<p>The foundry rule is also the clearest illustration of how far
+American jurisdiction now extends. In the case of a phone processor
+designed by Xiaomi in China and made by TSMC in Taiwan, neither the
+designer, nor the foundry, nor the product is American; the
+jurisdictional hook is the American tools, design software and
+technology that sit deep inside the supply chain. A MOFCOM spokesperson
+said on November 17 that the measures depart from the important
+consensus reached by the two heads of state, and that China will take
+countermeasures if the American side insists on going its own way (<a href="https://www.globaltimes.cn/page/202611/1374476.shtml" target="_blank" rel="noopener">Global
+Times</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-07.webp" alt="Nothing American but the tools: the jurisdictional hook of the foundry rule" width="1600" height="351" loading="lazy"><figcaption>Figure 7. Nothing American but the tools: the jurisdictional hook
+of the foundry rule</figcaption></figure>
+<p><strong>5. The interests behind them.</strong> The American security
+establishment wants to slow China's access to frontier compute. American
+chipmakers wanted to keep selling into China, arguing that dependence on
+American hardware serves American interests, and the government's 25%
+cut of each sale was the price of that compromise. Congress is pulling
+the other way: the House Foreign Affairs Committee has published the
+license data, and Senator Dave McCormick has called for tighter
+controls, including on remote access (<a href="https://www.tokenpost.com/news/regulation/62489" target="_blank" rel="noopener">TokenPost</a>).
+Jensen Huang resigned as Nvidia's chief executive on November 12 and was
+reinstated by the board on November 23 (<a href="https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo" target="_blank" rel="noopener">Axios</a>),
+and Secretary Bessent has said that the threshold will not move above
+H200-class chips. Beijing, for its part, has put self-sufficiency ahead
+of cheaper imports: Chinese buyers largely declined the H200 even when
+it was licensed, in order to protect demand for Huawei and
+Cambricon.</p>
+<p>Congress has since moved from pressure to legislation. On December 3,
+Senate Banking Committee Chairman Tim Scott gave the last approval
+needed to fold three bills into the annual defense authorization act:
+the AI OVERWATCH Act, which would bar sales of Blackwell-class chips to
+China and other countries of concern for at least 18 months and includes
+language on remote access through overseas data centers; the Chip
+Security Act, which would require advanced chips sent abroad to carry a
+location tracking or inventory monitoring mechanism; and the MATCH Act,
+which would have Washington negotiate with its allies and then apply
+controls on chipmaking tools extraterritorially, with the servicing of
+restricted tools in China subject to American permission rather than
+banned outright (<a href="https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs" target="_blank" rel="noopener">Bloomberg</a>).
+The same day, Huang told the committee that Nvidia had not knowingly
+sold restricted chips to any customer diverting them to China, while
+conceding that “no company alone can stop smuggling” (<a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/" target="_blank" rel="noopener">Tech
+Policy Press</a>). Nvidia led the lobbying that stripped a similar
+measure from last year's defense bill, but since the bill itself has
+passed every year for half a century, the three measures now stand a
+good chance of becoming law.</p>
+<p><strong>6. Responses, winners and losers.</strong> The first response
+was rerouting. China's direct imports of American chipmaking tools fell
+by more than a third in 2025, to about US$2 billion, the lowest since
+2017, while imports from Singapore rose to US$5.7 billion and from
+Malaysia to US$3.4 billion as American toolmakers expanded production
+there (<a href="https://www.tomshardware.com/tech-industry/chinese-chip-tool-makers-posted-record-2025-revenues-while-margins-slipped" target="_blank" rel="noopener">Tom's
+Hardware, citing Nikkei</a>). The second was substitution: domestic
+tools made up about 35% of the equipment in Chinese fabs in 2025, up
+from 25%, and Naura and AMEC posted record revenues.</p>
+<p>The protected market that these controls create is also changing the
+economics of buying Chinese. When DeepSeek released the software for
+running its models on Huawei's Ascend chips on December 1, its figures
+showed that an Ascend 950DT earns about US$17.6 an hour serving the same
+model at the same price, against US$47.5 for an Nvidia Blackwell chip,
+so that it takes nearly three Huawei chips to do the work of one Nvidia
+chip. Because Blackwell servers sell on China's gray market for roughly
+five times their international price, however, the Huawei hardware works
+out marginally cheaper per unit of output, and Huawei's limited
+production capacity, rather than price, becomes the main constraint on
+its adoption (Trivium China, December 3, 2026, drawing on figures
+DeepSeek published; <a href="https://www.neoteo.com/en/deepseek-ascend-950dt-inference-what-the-update-shows" target="_blank" rel="noopener">Neoteo</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-08.webp" alt="Controls reroute trade and speed substitution" width="1600" height="685" loading="lazy"><figcaption>Figure 8. Controls reroute trade and speed substitution</figcaption></figure>
+<p>The winners so far are Taiwan, China's toolmakers, Huawei and
+Cambricon, and the Southeast Asian hubs where the tools are now
+assembled. The losers include Nvidia's China business, which sold about
+US$2.4 billion of H200-class chips into China in its last quarter before
+halting shipments (<a href="https://memeburn.com/nvidia-stops-shipping-h200-chips-to-china/" target="_blank" rel="noopener">Memeburn</a>),
+and the countries newly added to American license requirements. American
+toolmakers such as Applied Materials and Lam Research are quieter
+losers: the top three still earned close to US$19 billion from China in
+2025, but every new rule pushes more of China's demand toward domestic
+suppliers, and the demand the foundry rule sends back to SMIC will
+largely go to equipment that American firms are barred from
+supplying.</p>
+<p><strong>7. What to watch.</strong> Whether the three chip bills
+survive in the final text of the defense bill; how quickly licenses are
+granted for the foundry and packaging shipments now on hold; whether
+Chinese designers move faster to SMIC and Hua Hong; whether Beijing
+answers the November rule with anything more than the export controls on
+legged robots, high-torque joints and robotics software that MOFCOM
+announced on November 30 and that take effect on December 29, which even
+read as a countermeasure are a restrained one (<a href="https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation" target="_blank" rel="noopener">Geopolitechs</a>);
+whether it lets its rare earth suspension lapse on January 10, 2027; and
+SMIC's yields and China's HBM output, which together decide how far
+substitution can go.</p>
+<h2 id="deep-dive-2-energy-and-grid-equipment">Deep Dive 2: Energy and
+Grid Equipment</h2>
+<p>Energy is the mirror image of chips. Here China holds the structural
+advantage, and the United States is restricting Chinese equipment even
+though doing so worsens its own bottleneck.</p>
+<p><strong>1. What it is.</strong> The layer covers generation, from gas
+turbines and renewables to nuclear power, together with grid connection
+and the equipment that links a data center to the grid: large power
+transformers, switchgear and battery storage. A frontier AI campus now
+needs a gigawatt or more, which is the output of a large power
+station.</p>
+<p><strong>2. Who produces it.</strong> China generated more than twice
+as much electricity as the United States in 2025. It added about 445
+gigawatts of capacity in the first eleven months of 2025, against
+roughly 64 gigawatts projected for the United States over the whole year
+(<a href="https://www.scmp.com/economy/china-economy/article/3339668/ai-boom-needs-electricity-western-grids-are-strained-power-chinas-power" target="_blank" rel="noopener">SCMP</a>),
+and BloombergNEF expects China to add more than six times as much
+capacity as the United States over the next five years (<a href="https://www.aljazeera.com/economy/2026/5/28/chinas-secret-weapon-in-ai-race-with-us-lots-of-cheap-energy" target="_blank" rel="noopener">Al
+Jazeera</a>). The result shows up in the price: Chinese data centers pay
+roughly three US cents per kilowatt hour, about a third of the American
+level (<a href="https://www.chinadaily.com.cn/a/202603/03/WS69a64415a310d6866eb3b495.html" target="_blank" rel="noopener">China
+Daily</a>). China also holds about 80% of global lithium-ion battery
+production capacity (<a href="https://www.utilitydive.com/news/trump-grid-order-likely-to-cause-energy-storage-delays-cancellations-bloo/829306/" target="_blank" rel="noopener">Utility
+Dive, citing BNEF</a>) and supplies most of the world's solar panels.
+Gas turbines, by contrast, are a Western oligopoly: GE Vernova reported
+122 gigawatts of backlog and slot reservations, and new orders won't be
+delivered until around 2031 (<a href="https://www.gngresearch.com/articles/data-center-power-demand-cooling-limits-and-nuclear-offtake/" target="_blank" rel="noopener">GNG
+Research</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-09.webp" alt="Not a clean energy race, but simply an energy race" width="1600" height="685" loading="lazy"><figcaption>Figure 9. Not a clean energy race, but simply an energy
+race</figcaption></figure>
+<p><strong>3. How it is traded.</strong> The United States is short of
+exactly the equipment that China makes in abundance. Wood Mackenzie
+estimates a 15% shortage of power transformers in the United States in
+2026, with lead times for large units of up to four years against
+Chinese quotes of a few months (<a href="https://www.woodmac.com/press-releases/us-executive-order-banning-chinese-bulk-power-equipment-set-to-worsen-critical-transformer-shortage/" target="_blank" rel="noopener">Wood
+Mackenzie</a>). Korean exports of extra-high-voltage transformers passed
+one trillion won in the first half of 2026 for the first time (<a href="https://mbiz.heraldcorp.com/article/10811349" target="_blank" rel="noopener">Korea
+Herald</a>).</p>
+<p><strong>4. Barriers and their legal basis.</strong></p>
+<div class="table-caption">Table 3. Barriers to trade in energy and grid equipment</div>
+<div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Measure</strong></th>
+<th><strong>Imposed by</strong></th>
+<th><strong>Status</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Executive Order 14420 restricting imported bulk-power equipment from
+China and certain other countries</td>
+<td>United States</td>
+<td>Imposed (August 2026); implementing rules due December 24, 2026</td>
+</tr>
+<tr>
+<td>Foreign entity of concern rules barring clean energy and storage tax
+credits for projects with Chinese content above set thresholds</td>
+<td>United States</td>
+<td>Imposed from January 1, 2026</td>
+</tr>
+<tr>
+<td>Antidumping and countervailing duties on solar cells and modules
+from India, Indonesia and Laos, of up to 234% combined</td>
+<td>United States</td>
+<td>Imposed (2026)</td>
+</tr>
+<tr>
+<td>Section 232 investigation into polysilicon and its derivatives</td>
+<td>United States</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>In-depth Foreign Subsidies Regulation investigation into
+Goldwind</td>
+<td>European Union</td>
+<td>Opened February 2026</td>
+</tr>
+<tr>
+<td>Controls on lithium battery and graphite anode technologies</td>
+<td>China</td>
+<td>Suspended until January 10, 2027</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source-note">Sources: <a href="https://www.woodmac.com/press-releases/us-executive-order-banning-chinese-bulk-power-equipment-set-to-worsen-critical-transformer-shortage/" target="_blank" rel="noopener">Wood
+Mackenzie</a>; <a href="https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/12/us-renewables-battery-sectors-face-new-supply-chain-restrictions-in-2026-95772980" target="_blank" rel="noopener">S&amp;P
+Global</a>; <a href="http://www.pv-magazine.com/2026/09/14/department-of-commerce-finalizes-trade-duties-on-solar-imports-from-india-indonesia-and-laos/" target="_blank" rel="noopener">pv
+magazine</a>; <a href="https://www.caixinglobal.com/2026-02-06/wind-turbine-giant-goldwind-targeted-in-eu-subsidy-probe-102411944.html" target="_blank" rel="noopener">Caixin</a>.</p>
+<p>The legal basis is again largely national security: the bulk-power
+order is framed as protecting critical grid infrastructure, because
+inverters, battery management systems and transformers are connected
+devices, and it rests on IEEPA, which the Supreme Court has held cannot
+be used to impose tariffs but which remains available for prohibitions
+of this kind. The solar duties are the exception, being ordinary trade
+remedies, although each new case follows Chinese-owned production from
+one country of export to the next, much as security measures elsewhere
+in the stack chase rerouting.</p>
+<p><strong>5. The interests behind them.</strong> The Department of
+Energy, which administers the bulk-power order, worries about remote
+access and kill switches in Chinese inverters, transformers and battery
+systems, a concern that goes back to its first prohibition order in
+2020; American and allied manufacturers gain from the exclusion of
+Chinese competitors; and data center developers and utilities bear the
+cost in longer timelines. Beijing keeps its battery and graphite
+controls in reserve rather than using them, because its exporters
+benefit from the global build-out.</p>
+<p><strong>6. Responses, winners and losers.</strong> The Gulf shows how
+the two stacks can be combined. Gulf hosts buy Blackwell chips under
+American license, but they price their compute on solar panels and
+batteries that come largely from China. In Abu Dhabi, Masdar and EWEC
+are combining 5.2 gigawatts of solar with 19 gigawatt hours of storage
+to deliver one gigawatt of power around the clock, a US$6.1 billion
+project due online in 2027 (<a href="https://www.energy-storage.news/uae-masdar-world-largest-solar-plus-storage-19gwh-bess/" target="_blank" rel="noopener">Energy-Storage.news</a>),
+while Saudi Arabia holds the world record tariffs of 1.04 US cents per
+kilowatt hour for solar and 1.33 cents for wind (<a href="https://www.zawya.com/en/projects/utilities/saudi-renewable-energy-projects-total-64-gw-c0a95gnr" target="_blank" rel="noopener">Zawya</a>).
+A record tariff is not yet a connected power station, and Gulf delivery
+has lagged (<a href="https://www.agbi.com/opinion/renewable-energy/2026/08/the-gulfs-solar-revolution-is-running-late/" target="_blank" rel="noopener">AGBI</a>).
+China, for its part, requires new data centers in its national computing
+hubs to source at least 80% of their power from renewables (<a href="https://www.rystadenergy.com/news/chinas-data-center-capacity-doubling-of-power" target="_blank" rel="noopener">Rystad
+Energy</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-10.webp" alt="The Gulf builds on both stacks" width="1600" height="476" loading="lazy"><figcaption>Figure 10. The Gulf builds on both stacks</figcaption></figure>
+<p>The clear winners are the Korean transformer makers, HD Hyundai,
+Hyosung and LS Electric, who are building plants in the United States,
+and the Gulf hosts that can undercut American data centers on power. The
+losers are American data center timelines, and Chinese battery and solar
+exporters to the American market.</p>
+<p><strong>7. What to watch.</strong> The Department of Energy's
+implementing rules under EO 14420, due by December 24, 2026; China's
+decision on its battery and graphite controls when the suspension ends
+on January 10, 2027; the outcome of the polysilicon investigation; and
+whether power, rather than chips, becomes the binding constraint on the
+American build-out.</p>
+<h2 id="deep-dive-3-data-centers-and-connectivity">Deep Dive 3: Data
+Centers and Connectivity</h2>
+<p>This is the layer where third countries enter the story. Countries
+with cheap power and land are becoming hosts, and even exporters, of
+compute, and their business now depends on permission from Washington,
+which in turn depends on whom they serve.</p>
+<p><strong>1. What it is.</strong> The data center is where chips, power
+and connectivity come together. The layer covers servers, networking and
+optics, power distribution and cooling, the site itself, and the fiber
+and submarine cables that connect it to its customers.</p>
+<p><strong>2. Who produces it.</strong> The United States hosts most of
+the world's frontier AI compute. The Gulf is building compute at scale
+under American license: Stargate UAE is a one-gigawatt cluster in Abu
+Dhabi, built by G42's Khazna and operated with OpenAI and Oracle (<a href="https://thegulftape.com/articles/stargate-uae" target="_blank" rel="noopener">The Gulf Tape</a>),
+and in November 2025 Commerce authorized G42 and Saudi Arabia's Humain
+to buy the equivalent of up to 35,000 Blackwell chips each, subject to
+"rigorous security and reporting requirements" (<a href="https://commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports" target="_blank" rel="noopener">Commerce</a>).
+Southeast Asia has grown largely on Chinese demand. Johor in Malaysia
+had about 1,110 megawatts of operating capacity in the first half of
+2026, from almost nothing a few years earlier, with 602 megawatts under
+construction and about 2,486 megawatts in planning (<a href="https://garchquant.substack.com/p/the-geography-of-compute-access" target="_blank" rel="noopener">GARCH
+Quant, citing Cushman &amp; Wakefield</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-11.webp" alt="Compute hosts now need Washington&#x27;s permission" width="1600" height="700" loading="lazy"><figcaption>Figure 11. Compute hosts now need Washington&#x27;s
+permission</figcaption></figure>
+<p><strong>3. How it is traded.</strong> Compute is traded mainly as a
+service: a Chinese company can rent capacity in a data center abroad
+rather than importing the chips, and customs data never records it.
+ChinaTalk estimates that about one fifth of China's AI compute comes
+through remote access (<a href="https://www.chinatalk.media/p/the-remote-access-rule-will-slow" target="_blank" rel="noopener">ChinaTalk</a>),
+and the Institute for Progress estimated that about 75% of China's
+overseas AI compute would sit in Southeast Asia by the end of 2026 (<a href="https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html" target="_blank" rel="noopener">CNBC</a>).</p>
+<p><strong>4. Barriers and their legal basis.</strong> The remote access
+rule closes what is often called the cloud loophole. Any data center
+serving China-headquartered companies with more than 12 million TPP of
+aggregate compute now needs a license for the chips it receives, and
+existing operators have 90 days, until February 17, 2027, to obtain one,
+not merely to apply for one. TPP, or Total Processing Performance, is
+the measure of raw computing power that Commerce has used to set its
+thresholds since 2023. By our estimate, 12 million TPP corresponds to
+roughly 750 of Nvidia's H100-class chips, which is a small fraction of a
+single modern AI data center, so in practice any operator with a Chinese
+client of real scale will need a license. Indonesia, Malaysia,
+Singapore, Thailand and Brazil were added to the license requirements,
+while shipments to US-headquartered firms are exempt (<a href="https://www.pillsburylaw.com/en/news-and-insights/commerce-restricts-remote-access-advanced-chips.html" target="_blank" rel="noopener">Pillsbury</a>).
+The rule also formally rescinds the AI Diffusion Rule of January 2025,
+and BIS has made clear that it regards the existing headquarters-based
+control as having always covered cases in which Chinese firms were the
+main remote users of a data center, inviting voluntary self-disclosures
+from anyone who may already be in breach (<a href="https://www.mayerbrown.com/en/insights/publications/2026/11/bis-extends-chip-controls-to-remote-access-and-tightens-license-requirements" target="_blank" rel="noopener">Mayer
+Brown</a>; <a href="https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule" target="_blank" rel="noopener">Covington</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-12.webp" alt="Closing the cloud loophole: chip exporter, overseas data center and Chinese customer, with the diligence test" width="1439" height="610" loading="lazy"><figcaption>Figure 12. Closing the cloud loophole</figcaption></figure>
+<p>The diligence burden is the most significant part of the rule.
+Companies shipping the chips, whether Nvidia or the server makers that
+build them into systems, are now expected to obtain information from the
+foreign data center about that center's own checks on its customers, and
+if the data center refuses, the exporter is presumed to know that the
+compute may go to Chinese firms (<a href="https://www.nixonpeabody.com/insights/alerts/2026/11/16/bis-targets-remote-access-to-advanced-chips-through-overseas-data-centers" target="_blank" rel="noopener">Nixon
+Peabody</a>). In effect, that makes every Southeast Asian operator an
+investigator of its own clients. Enforcement has followed: on the day
+the rule was released, the Commerce and Justice Departments confirmed a
+criminal investigation into Megaspeed, a Singapore-based cloud company
+and former Nvidia customer, over suspected diversion of chips to China
+(<a href="https://www.justice.gov/opa/media/1472536/dl" target="_blank" rel="noopener">Department of
+Justice</a>). A week later, on November 23, Commerce added Megaspeed and
+six affiliates in Singapore, Malaysia and Thailand, among them a company
+owned by Alibaba, to the Entity List (<a href="https://news.bgov.com/artificial-intelligence/us-blacklists-alibaba-owned-company-in-setback-to-ai-ambitions" target="_blank" rel="noopener">Bloomberg
+Government</a>). Corporate filings have since placed Blackwell systems,
+which have never been licensed for China, in a Shanghai data center
+linked to Megaspeed's founder, Alice Huang (<a href="https://news.bloombergtax.com/esg/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang" target="_blank" rel="noopener">Bloomberg
+Tax</a>), and the New York Times has tied nearly 400 Nvidia-equipped
+servers to companies connected to her family, 28 of them containing
+chips that the United States has not authorized for export to China (<a href="https://gvwire.com/?p=280381" target="_blank" rel="noopener">GV Wire, reprinting the New York
+Times</a>).</p>
+<p><strong>5. The interests behind them.</strong> Washington wants to
+close the loophole and make chip access conditional on hosts choosing
+the American ecosystem. American hyperscalers benefit from the
+exemption. Gulf governments want to turn oil wealth into a compute
+export industry and have accepted American conditions to get the chips:
+G42 removed Huawei hardware from its systems and sold its Chinese
+investments (<a href="https://www.axios.com/2024/12/07/us-uae-microsoft-g42-ai-chips" target="_blank" rel="noopener">Axios</a>),
+and Humain has publicly undertaken not to buy Huawei equipment.
+Southeast Asian governments want investment from both sides, which the
+new rule makes harder, and Chinese cloud firms need offshore capacity
+while their access to advanced chips at home remains restricted.</p>
+<p><strong>6. Responses, winners and losers.</strong> The Gulf has
+picked a side on its customers, but not on its suppliers: it serves the
+American ecosystem with American chips, and powers them with Chinese
+panels and batteries. Johor did the opposite, building much of its
+capacity for Chinese tenants, and the Malaysian authorities were quick
+to insist publicly that all 117 of the country's data center projects
+must comply with the American rules (<a href="https://shattered.io/malaysia-117-data-centre-projects-must-meet-us-ai-chip-rules/" target="_blank" rel="noopener">Shattered</a>).
+For years, good relations with both the American and the Chinese side
+were an asset for Southeast Asia, but the new rule risks turning them
+into a liability. The response from Chinese firms is likely to seek more
+domestic capacity on Huawei chips, built where power is cheap in western
+China, particularly Xinjiang.</p>
+<p>The disruption in Southeast Asia came quickly. In late November
+Nvidia told server makers such as Dell and Supermicro to stop shipping
+its systems to Malaysia, Singapore, Thailand and Indonesia while it
+worked out how to comply, and one cloud executive described “sheer chaos
+in the region,” with no guidance on how to apply for a license even as
+the 90-day clock was running. Singapore-based Aolani, which had planned
+to lease compute to ByteDance, lost about US$500 million of bank credit,
+and ByteDance may now drop the deal (<a href="https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia" target="_blank" rel="noopener">Financial
+Times, via The Next Web</a>). The stakes for Nvidia are considerable,
+since it booked US$104 billion of revenue through its Singapore
+subsidiary in 2025, although part of that figure reflects sales to
+customers in Taiwan and China. Singapore's government says it has not
+confirmed the reports of a halt, and it has moved quickly to reassure
+Washington: Prime Minister Lawrence Wong has offered to help facilitate
+American checks on companies in Singapore where advanced chips are
+deployed, and Jacob Helberg, the Under Secretary of State for Economic
+Affairs, said on December 1 that the United States was “very impressed”
+with Singapore's cooperation, adding that “knowing where a chip is
+installed answers only half the question. We also need to know who can
+use it from the other side of the world” (<a href="https://mothership.sg/2026/12/us-impressed-singapore-cooperate-export-rules/" target="_blank" rel="noopener">Mothership</a>).</p>
+<p>Nvidia, for its part, has turned its Fleet Intelligence software,
+which verifies the identity and physical location of its chips, from an
+optional feature into a requirement for every neocloud customer outside
+the United States, a step announced on November 30 that anticipates what
+the Chip Security Act would make mandatory, although Huang acknowledged
+to senators that not every customer or country may accept it (<a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/" target="_blank" rel="noopener">TechCrunch</a>;
+<a href="https://news.theonlinecitizen.com/2026/12/04/jensen-huang-tells-us-senate-affair-with-megaspeed-s-alice-huang-outlasted-chip-blacklist" target="_blank" rel="noopener">The
+Online Citizen</a>).</p>
+<p>The first effects on Chinese labs are already visible. Reuters
+reported on November 26 that Z.ai, formerly Zhipu AI, has missed its
+November target for its next flagship model, which could now slip into
+2027, and that Moonshot AI expects the interval between its major
+releases to double from six months to a year or more if it loses access
+to overseas compute (<a href="https://taipeitimes.com/News/biz/archives/2026/11/27/2003868457" target="_blank" rel="noopener">Taipei
+Times, citing Reuters</a>). Moonshot had already scrapped a US$150
+million deal to use Blackwell chips through a data center in Indonesia
+(<a href="https://www.thestandard.com.hk/innovation/article/349741/" target="_blank" rel="noopener">The
+Standard</a>).</p>
+<p><strong>7. What to watch.</strong> How many licenses are granted
+before the 90-day window closes on February 17, 2027; whether Malaysia
+and Thailand legislate their own monitoring of data center customers;
+whether Gulf compute begins selling to Asian and African customers
+rather than only to American firms; whether the FCC publishes its
+long-planned ban on new models of Chinese optical transceivers, which
+carry data over fiber inside data centers and of which Chinese firms
+supply nearly two thirds of the world total; and further action on
+submarine cables, where the FCC now applies a presumption of denial to
+cable landing license applications from entities owned by, controlled
+by, or subject to the jurisdiction or direction of a foreign adversary,
+and since 2026 has barred the use of principal equipment produced by
+such entities (<a href="https://www.federalregister.gov/documents/2025/10/27/2025-19658/review-of-submarine-cable-landing-license-rules-and-procedures-to-assess-evolving-national-security" target="_blank" rel="noopener">Federal
+Register</a>; <a href="https://www.gtlaw.com/en/insights/2026/7/fcc-establishes-new-submarine-cable-licensing-requirements-seeks-comment-on-additional-measures" target="_blank" rel="noopener">Greenberg
+Traurig</a>).</p>
+<h2 id="the-other-layers">The Other Layers</h2>
+<p><strong>Critical materials: a shared foundation.</strong> Critical
+materials matter to AI for a simple reason: they go into nearly every
+layer above them. Gallium is used in the power chips that convert
+electricity inside AI servers, germanium in the fiber-optic cables that
+connect data centers, and rare earths in the magnets that drive cooling
+systems, wind turbines and, increasingly, the robots that put AI to
+work. Most of these components are also made in Japan, Europe or the
+United States, but the minerals inside them very largely pass through
+Chinese refineries, and that is where the leverage lies. China accounts
+for about 99% of refined gallium and nearly 60% of refined germanium (<a href="https://www.mining.com/?p=1192556" target="_blank" rel="noopener">Mining.com, citing Project
+Blue</a>), and 91% of the refined output of magnet rare earths (<a href="https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/" target="_blank" rel="noopener">The
+National, citing IEA</a>). On November 24, 2026, MOFCOM extended its
+suspension of the ban on gallium, germanium and antimony exports to the
+United States by only two months, to January 27, 2027 (<a href="https://qncnews.com/2026/11/24/china-extends-pause-on-gallium-and-germanium-export-ban-to-us/" target="_blank" rel="noopener">QNC
+News</a>), which is itself a signal. As noted above, however,
+diversification of processing is a policy in its own right rather than
+an AI play.</p>
+<p><strong>Models.</strong> Models are the engines that sit between the
+hardware and the applications. They are expensive to build, and for
+years part of the money came from American investors, which is why the
+pressure on this layer has moved from export controls to investment.
+Treasury's proposed rule under the COINS Act would prohibit American
+investment in entities of countries of concern developing any AI system,
+with comments that closed on December 7, 2026 and a final rule due by
+mid-March 2027 (<a href="https://www.pillsburylaw.com/en/news-and-insights/treasury-proposed-rule-implement-coins-act.html" target="_blank" rel="noopener">Pillsbury</a>).</p>
+<p><strong>Applications, data and digital capital.</strong> This is
+where most of the value of AI will actually be captured, as AI is built
+into services that can be delivered across borders over the internet,
+such as software, cloud computing, design, consulting and finance.
+Richard Baldwin, an American trade economist at IMD in Switzerland,
+calls the assets needed to do this "digital capital": the data,
+software, platforms and organizational know-how that allow a country to
+put AI to productive use. His recent work on the "Global Office" (<a href="https://www.nber.org/papers/w35975" target="_blank" rel="noopener">NBER Working Paper 35975</a>,
+October 2026; summarized in <a href="https://cepr.org/voxeu/columns/global-office-globalisations-frontier-shifting-factories-offices" target="_blank" rel="noopener">VoxEU</a>)
+shows that China accounted for only 3.9% of world exports of digitally
+deliverable services in 2024, despite all the digital capital it has
+built at home, largely because that capital sits behind data and
+platform barriers.</p>
+<p><strong>People and know-how.</strong> A great deal of what makes a
+fab work or a model train well is what the technology writer Dan Wang,
+in his book <em>Breakneck</em>, calls "process knowledge": the practical
+expertise that builds up through hands-on experience, which cannot
+easily be written into blueprints or manuals and which, as he puts it,
+"exists mostly in people's heads and the pattern of their relationships
+to other technical workers." Wang argues that this, more than cheap
+labor, explains China's edge as a manufacturing hub, since dense
+clusters like Shenzhen allow engineers and workers to move between firms
+and carry what they have learned with them, whereas the United States
+allowed much of its own process knowledge to wither when it moved
+production offshore. For the same reason, know-how moves when people
+move, which is why both sides now restrict outflows: the United States
+has barred its citizens from supporting advanced chip production in
+China since October 2022, and China now requires its top AI researchers,
+founders and executives to obtain approval before traveling abroad (<a href="https://news.bloomberglaw.com/securities-law/china-expands-travel-curbs-to-top-ai-talent-at-private-firms" target="_blank" rel="noopener">Bloomberg
+Law</a>).</p>
+<h2 id="who-is-positioning-where">Who Is Positioning Where</h2>
+<p>The Gulf and Southeast Asia are only the most visible examples of
+countries positioning themselves to benefit from the AI build-out. Most
+countries occupy one or two layers rather than the whole stack, and most
+do so on terms set by one of the two large powers. The table below gives
+a first classification, using the tiers set out earlier; in the
+shared-foundation layers, the countries listed are suppliers on which AI
+depends rather than countries pursuing an AI strategy as such.</p>
+<div class="table-caption">Table 4. Who is positioning where, by layer of the stack</div>
+<div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Layer</strong></th>
+<th><strong>Tier</strong></th>
+<th><strong>Countries positioning themselves</strong></th>
+<th><strong>The bet</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Critical materials</td>
+<td>Shared foundation</td>
+<td>Australia above all; Japan, Malaysia, Thailand, Vietnam and Cambodia
+through minerals deals with the United States; Saudi Arabia, Brazil and
+Kazakhstan</td>
+<td>Become the non-Chinese source of supply and, above all, of
+refining</td>
+</tr>
+<tr>
+<td>Energy and grid equipment</td>
+<td>Shared foundation</td>
+<td>Korea in transformers; the Nordic countries, Canada and the Gulf as
+sources of cheap power</td>
+<td>Supply the equipment the United States lacks, or sell cheap power to
+data centers</td>
+</tr>
+<tr>
+<td>Chips and chipmaking</td>
+<td>AI-specific (advanced) and shared (mature)</td>
+<td>Japan, Korea in HBM, India, and Malaysia, Vietnam and the
+Philippines in assembly and packaging</td>
+<td>Win diversification orders and back-end work</td>
+</tr>
+<tr>
+<td>Data centers and connectivity</td>
+<td>AI-specific</td>
+<td>The Gulf, Malaysia, India, Spain and Portugal, Kenya, Brazil and
+Mexico; cable hubs such as Egypt, Oman and Singapore</td>
+<td>Host compute, or control the routes that data takes</td>
+</tr>
+<tr>
+<td>Models</td>
+<td>AI-specific</td>
+<td>France, the UAE, Korea, India, Canada and Japan</td>
+<td>Sovereign models that keep value and data at home</td>
+</tr>
+<tr>
+<td>Applications and digital capital</td>
+<td>Diffuse</td>
+<td>India, Ireland, Israel and Singapore; the Philippines, exposed as AI
+automates back-office work</td>
+<td>Sell AI-enabled services across borders</td>
+</tr>
+<tr>
+<td>People and know-how</td>
+<td>Diffuse</td>
+<td>India and Canada as sources of talent; the Gulf and Singapore as
+magnets for it</td>
+<td>Train, attract or retain the people</td>
+</tr>
+</tbody>
+</table></div>
+<p>A few examples show how uneven these positions are. Australia's Lynas
+became the first company outside China to produce commercial quantities
+of dysprosium, and the US–Australia framework includes Pentagon funding
+for a gallium refinery in Australia (<a href="https://www.csis.org/analysis/unpacking-us-australia-critical-minerals-framework-agreement" target="_blank" rel="noopener">CSIS</a>);
+the United States has signed more than 40 minerals pacts during the
+current administration, although they lack binding legal force (<a href="https://www.spglobal.com/energy/en/news-research/latest-news/metals/111026-us-turns-to-minerals-diplomacy-to-spur-investment-diversify-supply" target="_blank" rel="noopener">S&amp;P
+Global</a>). India opened Micron's assembly and test plant in Gujarat in
+February 2026, but its first real fab, the Tata–PSMC project at Dholera,
+is now not expected to produce commercially until mid-2028, and then
+mainly at 90 nanometers (<a href="https://siteselection.com/asia-india-where-the-semiconductor-program-stands-among-asian-hubs/" target="_blank" rel="noopener">Site
+Selection</a>). At the services end, India's 4.9% share of world exports
+of digitally deliverable services already exceeds China's.</p>
+<p>Two patterns stand out. The first is that positions at the
+AI-specific layers almost always sit inside the American perimeter,
+because they depend on American chips, while positions at the shared
+foundations frequently depend on Chinese inputs; like the Gulf, many
+countries pick a side on one layer and hedge on others. The second is
+that hosting physical layers captures less value than it appears to,
+whether that means mining without refining, packaging without design, or
+data centers without digital capital.</p>
+<h2 id="the-contest-at-the-top-of-the-stack">The Contest at the Top of
+the Stack</h2>
+<p>The rivalry over AI is usually described as a race to artificial
+general intelligence or superintelligence, but the commercial question
+is who will earn a return on all the investment, and that question will
+be settled at the top of the stack.</p>
+<p><strong>Someone has to pay for the build-out.</strong> American
+investment in information processing equipment and software reached
+4.91% of GDP in the first quarter of 2026, above the 4.46% peak of the
+dot-com era (<a href="https://finance.yahoo.com/sectors/technology/articles/ai-spending-boom-now-bigger-150800391.html" target="_blank" rel="noopener">Yahoo
+Finance</a>). That is the wide measure, covering all business investment
+in computers and software. The AI-specific part, the capital spending of
+the large cloud companies, comes to about 2% of GDP (<a href="https://fortune.com/2026/02/23/ai-capex-us-gdp-negative-pantheon/" target="_blank" rel="noopener">Fortune,
+citing Apollo</a>), which is the scale of the interstate highway program
+at its height (<a href="https://tomtunguz.com/llm-impact-gdp/" target="_blank" rel="noopener">Tomasz
+Tunguz</a>) and not far short of what the United States spends on
+defense. Capex is on pace to absorb about 92% of the hyperscalers'
+operating cash flow (<a href="https://finviz.com/news/322350/ai-overdrive-why-big-tech-is-spending-more-than-during-the-dot-com-boom" target="_blank" rel="noopener">Finviz</a>).
+Consumer subscriptions will not recoup this, for the simple reason that
+most users pay nothing or about US$20 a month, so the returns have to
+come from firms building AI into the way they work. Roughly 80% of
+Anthropic's revenue comes from enterprise customers, against about 40%
+for OpenAI (<a href="https://buttondown.com/dodatathings/archive/the-overtake-underneath-what-bifurcated-when/" target="_blank" rel="noopener">DoDataThings</a>).</p>
+<p><strong>Chinese models win usage, not revenue.</strong> On that
+terrain, the closed models of the American labs compete with Chinese
+open-weight models that are close behind and far cheaper. Chinese models
+have trailed American capabilities by about seven months on average
+since 2023 (<a href="https://epoch.ai/data-insights/us-vs-china-eci" target="_blank" rel="noopener">Epoch AI</a>),
+Moonshot's Kimi K3 launched in July 2026 at roughly a third of American
+frontier pricing (<a href="https://theclarity.us/editions/2026-07-25/investor" target="_blank" rel="noopener">Clarity</a>),
+and by mid-2026 Chinese models handled 46.4% of the tokens routed
+through OpenRouter, against 35.7% for American models (<a href="https://digitalinasia.com/china-open-source-ai/" target="_blank" rel="noopener">Digital in
+Asia</a>). Yet DeepSeek's share of token usage on Vercel rose to about
+17% while its share of revenue stayed near 1% (<a href="https://www.datagravity.dev/p/chinas-open-weight-takeover" target="_blank" rel="noopener">Data
+Gravity</a>). Chinese open weights are therefore less a direct threat to
+American revenue than a ceiling on what the American labs can charge for
+anything short of the frontier. It is the American labs' lunch that is
+at risk, more than America's, since American application firms gain from
+cheap inputs.</p>
+<p>Two developments since the remote access rule took effect show both
+sides of the picture. The rule has slowed the labs that depend most on
+rented compute abroad, as described above, yet on December 3 MiniMax
+released M4, a model with 2.74 trillion parameters and the first Chinese
+model of that scale since the rule took effect, although it was almost
+certainly developed beforehand. On an independent benchmark of financial
+tasks, M4 matched Anthropic's flagship Claude model at about a fifth of
+the cost, though it took four times as long, while on long software
+engineering tasks lasting several hours it still trailed the best
+American models by some 30 to 37 percentage points. MiniMax also reports
+that it served M4 at high throughput on Huawei's Ascend 950DT, which
+says less about the chip than about how far Chinese labs are going to
+extract more from each unit of scarce compute (<a href="https://www.geopolitechs.org/p/minimax-m4-chinas-first-trillion" target="_blank" rel="noopener">Geopolitechs</a>).</p>
+<figure><img src="../assets/ai-stack-explainer/fig-13.webp" alt="Chinese models win usage, not revenue" width="1600" height="451" loading="lazy"><figcaption>Figure 13. Chinese models win usage, not revenue</figcaption></figure>
+<p><strong>AI fuses the Global Office and the Global Factory.</strong>
+The deeper version of the argument draws on Richard Baldwin's work on
+the "servicification" of manufacturing, by which he means the growing
+share of services, from design and software to data and after-sales
+support, embedded in the value of manufactured goods. AI is becoming one
+more such input, both in the goods themselves and in the processes that
+make them, and China is where most of those processes run. China
+installed 354,000 industrial robots in 2025, 59% of the world total, and
+its 15th Five-Year Plan places AI-powered robotics at the core of
+industrial strategy (<a href="https://ifr.org/ifr-press-releases/news/china-makes-ai-powered-robots-core-of-national-strategy" target="_blank" rel="noopener">IFR</a>).
+In Baldwin's terms, the United States is the hub of the Global Office,
+the network of cross-border services trade, and China the hub of the
+Global Factory, the network of manufacturing supply chains; embedded AI
+fuses the two.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-14.webp" alt="AI fuses the Global Office and the Global Factory" width="1600" height="691" loading="lazy"><figcaption>Figure 14. AI fuses the Global Office and the Global
+Factory</figcaption></figure>
+<p>The obvious precedent is 5G, with one caveat: Huawei's licensing
+revenue came to only about US$630 million in 2024, around 0.5% of
+turnover, so 5G brought influence more than rent (<a href="https://techblog.comsoc.org/?p=1075294" target="_blank" rel="noopener">IEEE ComSoc Tech
+Blog</a>). The other precedent to watch is the American connected
+vehicles rule, which from model year 2027 bars vehicles running Chinese
+or Russian covered software (<a href="https://bis.gov/node/7478" target="_blank" rel="noopener">BIS</a>). Once ordinary manufactured
+goods run foreign software, trade in goods moves out of the world of
+tariffs and into the world of national security.</p>
+<h2 id="who-benefits">Who Benefits</h2>
+<p>A country's gains from AI depend on two things that the barriers now
+shape: whether it can accumulate the digital capital needed to put AI to
+productive use, and how open it is to cross-border flows of data, chips
+and capital.</p>
+<figure><img src="../assets/ai-stack-explainer/fig-15.webp" alt="Digital capital against openness: four ways of positioning in the AI economy" width="1344" height="798" loading="lazy"><figcaption>Figure 15. Digital capital against openness: four ways of
+positioning in the AI economy</figcaption></figure>
+<p><strong>Open exporters</strong>, such as the United States, the
+United Kingdom, Ireland and Singapore, have both, and they capture most
+of the value in services trade. <strong>Walled accumulators</strong>, of
+which China is the leading example, build digital capital at enormous
+scale but behind data and platform barriers, so they are strong at home
+but export little of it as services. <strong>Compute hosts</strong>,
+such as the Gulf, turn cheap power and capital into data centers, but
+their chips come under American license and their main customers are
+foreign. And much of the Global South is <strong>open but thin</strong>,
+open to flows but with little digital capital to put AI to work.</p>
+<p>For China, self-sufficiency in chips and cheap power can secure the
+bottom of the stack, but the value higher up depends on firms adopting
+AI, and on whether Chinese services and models can find markets abroad.
+For the countries between the two large powers, hosting compute without
+digital capital, or without permission to serve both customers, is
+likely to produce less benefit than governments expect, and the American
+remote access rule has just put that proposition to the test in
+Southeast Asia.</p>
+<h2 id="what-to-watch-december-2026">What to Watch: December 2026</h2>
+<p>The dates that follow reflect the state of play as of early December
+2026 and are likely to change, even if the broader framework set out
+above holds for some time. They are the near-term decisions that will
+show which way the barriers move.</p>
+<div class="table-caption">Table 5. Key dates to watch</div>
+<div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Date</strong></th>
+<th><strong>What happens</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>December 2026</strong></td>
+<td>Final text and passage of the annual defense bill, expected to
+include the AI OVERWATCH, Chip Security and MATCH Acts</td>
+</tr>
+<tr>
+<td><strong>December 14–15, 2026</strong></td>
+<td>G20 summit in Miami, expected to bring a fourth meeting between
+President Xi and President Trump this year and a decision on extending
+the Busan truce</td>
+</tr>
+<tr>
+<td><strong>December 24, 2026</strong></td>
+<td>Deadline for the Department of Energy's implementing rules under EO
+14420 on bulk-power equipment</td>
+</tr>
+<tr>
+<td><strong>December 29, 2026</strong></td>
+<td>China's export controls on legged robots, high-torque joints and
+robotics software take effect</td>
+</tr>
+<tr>
+<td><strong>January 10, 2027</strong></td>
+<td>China's suspension of its October 2025 rare earth and battery
+controls ends, including Announcement 61</td>
+</tr>
+<tr>
+<td><strong>January 19, 2027</strong></td>
+<td>Comments due on the remote access and foundry rule, already in
+force</td>
+</tr>
+<tr>
+<td><strong>January 27, 2027</strong></td>
+<td>China's suspension of its gallium, germanium and antimony export ban
+to the United States ends</td>
+</tr>
+<tr>
+<td><strong>February 17, 2027</strong></td>
+<td>Deadline for overseas data centers serving China-headquartered firms
+to obtain licenses under the remote access rule</td>
+</tr>
+<tr>
+<td><strong>Mid-March 2027</strong></td>
+<td>Treasury's deadline to issue the final outbound investment rule</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="about-this-explainer">About This Explainer</h2>
+<p>This explainer reflects developments as of December 4, 2026. Several
+of the figures come from secondary reporting of customs or industry
+data, and the classification of countries in "Who Is Positioning Where"
+is a first assessment that distinguishes announced, under-construction
+and operational projects only where the sources allow. Market Access X
+is developing a companion data tool that will map the stack layer by
+layer and country by country, extending the framework set out here.</p>
+<h2 id="sources">Sources</h2>
+<p>The main sources are listed below; others are linked in the text.</p>
+<ul>
+<li><p><a href="https://www.pillsburylaw.com/en/news-and-insights/commerce-restricts-remote-access-advanced-chips.html" target="_blank" rel="noopener">Pillsbury:
+Commerce restricts remote access to advanced chips (November
+2026)</a></p></li>
+<li><p><a href="https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/" target="_blank" rel="noopener">Gibson
+Dunn: BIS expands advanced computing controls (November 18,
+2026)</a></p></li>
+<li><p><a href="https://pstaidecrypted.substack.com" target="_blank" rel="noopener">Paul Triolo,
+AIStackDecrypted: Long Arm Meets Long Arm (November 21,
+2026)</a></p></li>
+<li><p><a href="https://www.chinatalk.media/p/the-remote-access-rule-will-slow" target="_blank" rel="noopener">ChinaTalk:
+The remote access rule buys six months of compute lead (November
+2026)</a></p></li>
+<li><p><a href="https://muse.jhu.edu/article/730804" target="_blank" rel="noopener">Henry Farrell and
+Abraham Newman: Weaponized Interdependence, International Security
+(2019)</a></p></li>
+<li><p><a href="https://globaltradealert.org/reports/divide-and-rule" target="_blank" rel="noopener">Global Trade
+Alert: Divide and Rule? Chinese export management of rare earths since
+the Busan Accord</a></p></li>
+<li><p><a href="https://epoch.ai/publications/huaweis-roadmap-to-2031" target="_blank" rel="noopener">Epoch AI:
+Huawei's roadmap to 2031</a></p></li>
+<li><p><a href="https://www.tomshardware.com/tech-industry/chinese-chip-tool-makers-posted-record-2025-revenues-while-margins-slipped" target="_blank" rel="noopener">Tom's
+Hardware, citing Nikkei: Chinese chip tool makers and import
+rerouting</a></p></li>
+<li><p><a href="https://www.woodmac.com/press-releases/us-executive-order-banning-chinese-bulk-power-equipment-set-to-worsen-critical-transformer-shortage/" target="_blank" rel="noopener">Wood
+Mackenzie: EO 14420 and the transformer shortage (August 31,
+2026)</a></p></li>
+<li><p><a href="https://www.americanbar.org/groups/public_contract_law/resources/procurement-lawyer/2026-fall/ieepa-tariffs-struck-down-replacement-tariffs-expired/" target="_blank" rel="noopener">American
+Bar Association: IEEPA tariffs struck down, replacement tariffs expired
+(Fall 2026)</a></p></li>
+<li><p><a href="https://globaltaxnews.ey.com/news/2026-1607" target="_blank" rel="noopener">EY: USTR
+finalizes Section 301 forced labor tariffs on 60 economies (July 24,
+2026)</a></p></li>
+<li><p><a href="https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/" target="_blank" rel="noopener">The
+National: China extends pause on rare earth curbs (November 9,
+2026)</a></p></li>
+<li><p><a href="https://www.pillsburylaw.com/en/news-and-insights/treasury-proposed-rule-implement-coins-act.html" target="_blank" rel="noopener">Pillsbury:
+Treasury proposed rule implementing the COINS Act</a></p></li>
+<li><p><a href="https://www.csis.org/analysis/unpacking-us-australia-critical-minerals-framework-agreement" target="_blank" rel="noopener">CSIS:
+Unpacking the US–Australia Critical Minerals Framework
+Agreement</a></p></li>
+<li><p><a href="https://commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports" target="_blank" rel="noopener">Department
+of Commerce: Statement on UAE and Saudi chip exports (November
+2025)</a></p></li>
+<li><p><a href="https://www.mayerbrown.com/en/insights/publications/2026/11/bis-extends-chip-controls-to-remote-access-and-tightens-license-requirements" target="_blank" rel="noopener">Mayer
+Brown: BIS extends chip controls to remote access and tightens license
+requirements (November 2026)</a></p></li>
+<li><p><a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/" target="_blank" rel="noopener">Tech
+Policy Press: Transcript of Jensen Huang’s testimony before the Senate
+Banking Committee (December 3, 2026)</a></p></li>
+<li><p><a href="https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs" target="_blank" rel="noopener">Bloomberg:
+Congress moves closer to adopting tougher China AI chip curbs (December
+4, 2026)</a></p></li>
+<li><p><a href="https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia" target="_blank" rel="noopener">Financial
+Times: Nvidia halts chip shipments to south-east Asia (November 26,
+2026), as reported by The Next Web</a></p></li>
+<li><p><a href="https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation" target="_blank" rel="noopener">Geopolitechs:
+MOFCOM Announcements 62 and 63, retaliation against BIS’s new remote
+compute rule? (November 30, 2026)</a></p></li>
+<li><p><a href="https://www.geopolitechs.org/p/minimax-m4-chinas-first-trillion" target="_blank" rel="noopener">Geopolitechs:
+MiniMax M4, China’s first trillion-parameter AI model since the latest
+US chip curbs (December 3, 2026)</a></p></li>
+<li><p>Trivium China: DeepSeek publishes the first real economics of
+running AI on Huawei chips (December 3, 2026)</p></li>
+<li><p><a href="https://www.neoteo.com/en/deepseek-ascend-950dt-inference-what-the-update-shows" target="_blank" rel="noopener">Neoteo:
+DeepSeek Ascend 950DT inference, what the update shows (December 3,
+2026)</a></p></li>
+<li><p><a href="https://www.nber.org/papers/w35975" target="_blank" rel="noopener">Richard Baldwin: The
+Global Office: How Globalisation’s Frontier is Shifting from Factories
+to Offices, NBER Working Paper 35975 (October 2026)</a></p></li>
+<li><p>Dan Wang: <em>Breakneck: China’s Quest to Engineer the
+Future</em> (W. W. Norton, 2025)</p></li>
+</ul>
+<h3 class="small-head">Disclaimer</h3>
+<p class="disclaimer">This explainer is produced by Market Access X for professional
+information purposes only. It does not constitute investment advice,
+legal advice, or a recommendation to buy or sell any security or asset.
+The analysis reflects information available at the time of writing and
+is subject to change, and several of the measures described are
+proposed, suspended or pending implementing rules. Market Access X
+accepts no liability for decisions made on the basis of this
+explainer.</p>
+        </div>
+
+        <div class="end-cta">
+            <p>Prefer to read offline or pass it on?</p>
+            <a href="../assets/ai-stack-trade-barriers-explainer.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download the PDF</a>
+        </div>
+    </main>
+
+    <div class="newsletter-strip">
+        <div class="ml-embedded" data-form="2iGnLO"></div>
+    </div>
+
+    <footer>
+        <span>&copy; 2026 Market Access X. All rights reserved.</span>
+        <div>
+            <a href="../index.html">Home</a>
+            <a href="../index.html#market-insights">Market Insights</a>
+            <a href="../legal.html">Legal &amp; Privacy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
