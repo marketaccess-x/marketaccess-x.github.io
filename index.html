@@ -477,8 +477,13 @@
         .ft-cta:hover { background: var(--accent-dark); }
         .ft-cta-alt { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
         .ft-cta-alt:hover { background: var(--accent); color: #fff; }
+        /* alternate sides on desktop: visual on the right, text on the left */
+        .ft.ft-flip { grid-template-columns: 1fr 1.35fr; }
+        .ft.ft-flip > .map-preview { order: 2; }
         @media (max-width: 900px) {
             .ft { grid-template-columns: 1fr; gap: 24px; }
+            .ft.ft-flip { grid-template-columns: 1fr; }
+            .ft.ft-flip > .map-preview { order: 0; }
             .ft-title { font-size: 26px; }
             .ft-stats { gap: 22px; }
         }
@@ -1269,7 +1274,7 @@
     </div>
 
     <!-- Featured: Market Access Sentry -->
-    <div class="ft reveal reveal-delay-1">
+    <div class="ft ft-flip reveal reveal-delay-1">
         <div class="map-preview">
             <div class="map-preview-header">
                 <span class="map-preview-title">Market Access Sentry</span>
@@ -1377,7 +1382,7 @@
     </div>
 
     <!-- Featured: Chinese BEV and battery footprint in Europe -->
-    <div class="ft reveal reveal-delay-1">
+    <div class="ft ft-flip reveal reveal-delay-1">
         <div class="map-preview">
             <div class="map-preview-header">
                 <span class="map-preview-title">Chinese BEV &amp; Battery Footprint in Europe</span>
