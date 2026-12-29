@@ -260,6 +260,11 @@ footer a{color:var(--teal-lt)}
 .xcard h3{font-family:Georgia,serif;font-weight:400;font-size:1.05rem;line-height:1.25;margin-bottom:5px}
 .xcard p{font-size:.78rem;color:var(--dim);line-height:1.45;margin-bottom:10px}
 .xcard .cta{display:inline-block;background:#B85C2A;color:#fff;text-decoration:none;font-size:.76rem;letter-spacing:.03em;padding:8px 14px;border-radius:3px;white-space:nowrap;transition:.15s}
+.xcard .formats{display:flex;flex-wrap:wrap;gap:8px}
+.xcard .formats .cta{padding:8px 10px;text-align:center}
+.xcard .formats .pdf{background:transparent;box-shadow:inset 0 0 0 1px #8999b3}
+.xcard .formats .pdf:hover{background:#33445e}
+@media(max-width:420px){.xcard .formats .cta{width:100%}}
 .xcard .cta:hover{background:#D98046}
 .xcard .cta:focus-visible{outline:2px solid var(--teal-lt);outline-offset:3px}
 @media(max-width:1180px){.hside{flex:none;width:100%;max-width:640px;align-items:flex-start}.hside .stamp{text-align:left}}
@@ -277,12 +282,15 @@ footer a{color:var(--teal-lt)}
   </div>
   <div class="hside">
     <div class="xcard">
-      <a class="pcover" href="https://marketaccess-x.com/assets/market-access-sentry-explainer.pdf" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://marketaccess-x.com/assets/market-access-sentry-cover-thumb.webp?v=dec2026" alt="" width="480" height="678"></a>
+      <a class="pcover" href="../../explainers/market-access-sentry.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://marketaccess-x.com/assets/market-access-sentry-cover-thumb.webp?v=dec2026" alt="" width="480" height="678"></a>
       <div>
         <div class="lab">The explainer behind this tracker</div>
         <h3>Is the Global South Closing to Chinese Exports?</h3>
-        <p>How the Sentry works, how to read it, and what the latest data show. Free PDF, December 2026 edition.</p>
-        <a class="cta" href="https://marketaccess-x.com/assets/market-access-sentry-explainer.pdf" target="_blank" rel="noopener" download>Download the explainer (PDF)</a>
+        <p>How the Sentry works, how to read it, and what the latest data show. Free interactive edition and PDF, December 2026.</p>
+        <div class="formats">
+          <a class="cta" href="../../explainers/market-access-sentry.html" target="_blank" rel="noopener">Read the explainer (HTML)</a>
+          <a class="cta pdf" href="../../assets/market-access-sentry-explainer.pdf" target="_blank" rel="noopener" download>Download the PDF</a>
+        </div>
       </div>
     </div>
     <div class="stamp">
