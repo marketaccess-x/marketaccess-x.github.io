@@ -201,6 +201,10 @@ h1 em{font-style:normal;color:var(--teal-lt)}
 .promo .cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;
   font-size:.82rem;letter-spacing:.03em;padding:11px 20px;border-radius:3px;white-space:nowrap;transition:.15s}
 .promo .cta:hover{background:var(--orange-lt)}
+.promo .ctas{display:flex;flex-direction:column;gap:10px}
+.promo .ctas .cta{text-align:center}
+.promo .cta.alt{background:transparent;box-shadow:inset 0 0 0 1px var(--orange-lt)}
+.promo .cta.alt:hover{background:var(--orange)}
 .promo .cta:focus-visible{outline:2px solid var(--teal-lt);outline-offset:3px}
 .method{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:5px}
 .method summary{cursor:pointer;padding:14px 18px;font-family:Georgia,serif;font-size:.95rem;color:var(--paper);
@@ -322,13 +326,16 @@ footer a{color:var(--teal-lt)}
 </div>
 
 <section class="promo">
-  <a class="pcover" href="https://marketaccess-x.com/assets/china-life-sciences-explainer.pdf" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://marketaccess-x.com/assets/china-life-sciences-cover-thumb.webp" alt="" width="480" height="678" loading="lazy"></a>
+  <a class="pcover" href="https://marketaccess-x.com/explainers/china-life-sciences.html" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="https://marketaccess-x.com/assets/china-life-sciences-cover-thumb.webp" alt="" width="480" height="678" loading="lazy"></a>
   <div>
     <div class="lab">The explainer behind this map</div>
     <h3>China's Place in the Global Life Sciences Value Chain</h3>
-    <p>How China's roles as R&amp;D hub, clinical trial venue and manufacturing base shape flows of intellectual property rights, data and goods across its borders, and how Washington and Beijing are using trade and investment restrictions to control these flows. Free PDF, positions as of 28 October 2026.</p>
+    <p>How China's roles as R&amp;D hub, clinical trial venue and manufacturing base shape flows of intellectual property rights, data and goods across its borders, and how Washington and Beijing are using trade and investment restrictions to control these flows. The interactive edition gives positions as of 29 December 2026 and the free PDF as of 28 October 2026.</p>
   </div>
-  <a class="cta" href="https://marketaccess-x.com/assets/china-life-sciences-explainer.pdf" target="_blank" rel="noopener" download>Download the explainer (PDF)</a>
+  <div class="ctas">
+    <a class="cta" href="https://marketaccess-x.com/explainers/china-life-sciences.html" target="_blank" rel="noopener">Read the explainer</a>
+    <a class="cta alt" href="https://marketaccess-x.com/assets/china-life-sciences-explainer.pdf" target="_blank" rel="noopener" download>Download the PDF</a>
+  </div>
 </section>
 
 <details class="method"><summary>Scope, evidence and outstanding checks</summary><div class="mbody"><div>
@@ -604,6 +611,10 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')results.hidden=true}
 const Q=new URLSearchParams(location.search);
 if(Q.get('q')){d3.select('#q').property('value',Q.get('q')).dispatch('input');}
 if(Q.get('yrd')){const b=[proj([118.0,33.0]),proj([122.6,28.4])]; zoomTo([[b[0][0],b[0][1]],[b[1][0],b[1][1]]],.92,0);}
+const LY=Q.get('ly'),PR=Q.get('pr');
+if(LAY[LY]||HELD.has(PR)){qset=new Set(ALL.filter(d=>(!LAY[LY]||d.ly===LY)&&(!HELD.has(PR)||d.pr===PR)).map(d=>d.id));
+ if(LAY[LY]){view='layer';d3.selectAll('.vbtn[data-view]').attr('aria-pressed',function(){return this.dataset.view===view;});}
+ if(HELD.has(PR)){pick.property('value',PR);zoomTo(path.bounds(CHINA.features.find(z=>z.properties.n===PR)),.8,0);}}
 if(Q.get('sel')){const d=ALL.find(x=>x.id===Q.get('sel')); if(d){sel=d.id; show(d); paint();}}
 paint();
 
